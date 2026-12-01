@@ -273,7 +273,7 @@ def build():
   for f, t, intro, _ in PAGES:
     index.append(f"- [{t}]({f}): {intro}")
   index.append(f"- [{MODULES_PAGE[1]}]({MODULES_PAGE[0]}): {MODULES_PAGE[2]}")
-  index += ["", "For the ideas behind the classes see the discussion in `manual/docs`.", ""]
+  index += ["", "For the ideas behind the classes see the [discussion](../docs/discussion.md).", ""]
   files["README.md"] = "\n".join(index)
   return files
 

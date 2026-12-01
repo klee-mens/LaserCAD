@@ -9,4 +9,4 @@ Interfaces of the public classes and functions of LaserCAD, generated from the c
 - [Non-interacting components](non_interacting.md): Components that are drawn but do not change the rays.
 - [Ready-made modules](modules.md): Functions and classes that build complete assemblies (telescopes, compressors, amplifiers, ...).
 
-For the ideas behind the classes see the discussion in `manual/docs`.
+For the ideas behind the classes see the [discussion](../docs/discussion.md).

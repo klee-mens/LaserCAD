@@ -13,7 +13,8 @@ consists of four parts:
    and modules in `reference/`. The pages are generated from the code by
    `reference/build_reference.py`; rerun it after changing signatures or
    docstrings (a unit test reminds you).
-4. **Discussion and explanation** (understanding oriented): `docs/` describes
+4. **Discussion and explanation** (understanding oriented):
+   [`docs/discussion.md`](docs/discussion.md) describes
    the object structure of LaserCAD together with some thoughts about the why
    and how.
 

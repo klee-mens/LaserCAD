@@ -278,7 +278,7 @@ xyz-stages. A general unit_mount secret is, that most of them have member
 variables like *self.is_horizontal = True* that sets its axes always to a certain
 constraint, now matter how you try to change it. In this case the inner coordinate
 system axes can only change in the xy plane, the z-axis is fixed. To understand
-why you can look in the Discussion and Reference in the Docs or read the code in
+why you can look in the [discussion](docs/discussion.md) or read the code in
 basic_optics/mounts.
 
 At the end of this section let's have some fun and spice up a setup. We will

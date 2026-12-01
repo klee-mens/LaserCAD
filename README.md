@@ -119,7 +119,7 @@ see `manual/README.md`:
 - Tutorials (`manual/TutorialLaserCAD.md`, scripts in `manual/tutorial`)
 - How-to guides (`manual/how_to_*.md`), e.g. a stretcher and a white cell
 - Reference of all classes, generated from the code (`manual/reference`)
-- Discussion (`manual/docs`)
+- Discussion of the concepts behind LaserCAD ([`manual/docs/discussion.md`](manual/docs/discussion.md))
 
 ## Tests
 
